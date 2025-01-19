@@ -9,3 +9,5 @@ These are the features that the mvp (minimum viable product) will need to includ
 This is **how** the app should function
 1. With minimum wait time, fast
 2. Cross platform 
+3. Open standards (html, css, js)
+4. Client side logic
