@@ -11,3 +11,4 @@ This is **how** the app should function
 2. Cross platform 
 3. Open standards (html, css, js)
 4. Client side logic
+5. Hand made (no ai)
